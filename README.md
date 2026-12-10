@@ -1,4 +1,4 @@
-# GUÍA DEL ALUMNADO Y DISEÑO INSTRUCCIONAL
+# README
 
 ## Sistemas de Gestión Empresarial (SGE)
 
